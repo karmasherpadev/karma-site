@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karma Sherpa – Full-stack engineer</title>
+<meta name="description" content="Karma Sherpa is a full-stack engineer who turns complex problems into simple, reliable software.">
+<meta property="og:title" content="Karma Sherpa – Full-stack engineer">
+<meta property="og:description" content="Simple, reliable software. Clean code. Lots of coffee.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --snow: #f2f6f8;
+  --ink: #15222e;
+  --muted: #4d6172;
+  --glacier: #2f6b8f;
+  --flag: #c9392c;
+  --line: #cfdbe2;
+  --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  box-sizing: border-box;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --snow: #121c25;
+    --ink: #e8eff3;
+    --muted: #9db2c1;
+    --glacier: #7ab4d6;
+    --flag: #ee7a6e;
+    --line: #2a3b49;
+    color-scheme: dark;
+  }
+}
+*, *::before, *::after { box-sizing: inherit; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--snow);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+.wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem; }
+a { color: var(--glacier); text-underline-offset: 0.2em; }
+a:hover { color: var(--flag); }
+a:focus-visible { outline: 3px solid var(--flag); outline-offset: 3px; border-radius: 2px; }
+
+header.top { padding: 1.5rem 0; }
+header.top .wrap { display: flex; justify-content: space-between; align-items: baseline; }
+.mark { font-family: var(--display); font-weight: 700; text-decoration: none; color: var(--ink); }
+nav a { font-family: var(--display); font-weight: 500; margin-left: 1.25rem; text-decoration: none; color: var(--muted); }
+nav a:hover { color: var(--ink); }
+
+.hero { padding: 5rem 0 2rem; }
+h1 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(3rem, 11vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin: 0 0 1.5rem;
+}
+.lead { font-size: 1.35rem; max-width: 34rem; color: var(--muted); margin: 0; }
+.lead strong { color: var(--ink); font-weight: 600; }
+
+.ridge { display: block; width: 100%; height: auto; margin: 2.5rem 0 0; }
+.ridge path { fill: none; stroke: var(--glacier); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.ridge .peak { fill: var(--flag); stroke: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .ridge path.line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: climb 2.4s ease-out 0.2s forwards; }
+  .ridge .peak { opacity: 0; animation: show 0.3s ease-out 2.4s forwards; }
+}
+@keyframes climb { to { stroke-dashoffset: 0; } }
+@keyframes show { to { opacity: 1; } }
+
+section { padding: 3.5rem 0 1rem; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 1.75rem; letter-spacing: -0.01em; margin: 0 0 1rem; }
+section p { margin: 0 0 1rem; max-width: 38rem; }
+
+.empty { border-left: 3px solid var(--line); padding-left: 1.25rem; color: var(--muted); }
+
+.links { list-style: none; padding: 0; margin: 0; }
+.links li { margin: 0 0 0.5rem; }
+
+footer { margin-top: 4rem; padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+
+.post { padding: 1.25rem 0; border-top: 1px solid var(--line); }
+.post h3 { font-family: var(--display); font-weight: 700; font-size: 1.3rem; margin: 0 0 0.15rem; }
+.post time { display: block; color: var(--muted); font-size: 0.95rem; margin-bottom: 0.75rem; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top">Karma Sherpa</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Karma<br>Sherpa</h1>
+    <p class="lead">Software engineer. <strong>Eat, sleep, code, repeat</strong>, with far too much coffee in between.</p>
+    <svg class="ridge" viewBox="0 0 1000 120" preserveAspectRatio="none" role="img" aria-label="A mountain ridgeline">
+      <path class="line" pathLength="1" d="M0 110 L90 88 L170 98 L260 60 L330 72 L430 30 L500 52 L590 22 L650 44 L740 70 L820 48 L900 84 L1000 62"/>
+      <circle class="peak" cx="590" cy="22" r="5"/>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <section id="about">
+      <h2>About</h2>
+      <p>Hi, I’m Karma Sherpa, a full-stack engineer obsessed with turning complex problems into simple, reliable software. Whether I’m optimizing database queries or refining a UI, I care deeply about writing clean code that makes people’s lives a little easier.</p>
+      <p>When I step away from the terminal, you can find me hiking, experimenting with pour-over coffee, or contributing to open-source tools.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="empty">Projects are on the way. In the meantime, you can see what I’m building on <a href="https://github.com/karmasherpadev">GitHub</a>.</p>
+    </section>
+
+    <section id="writing">
+      <h2>Writing</h2>
+      <article class="post">
+        <h3>Hello, world</h3>
+        <time datetime="2026-11-27">November 27, 2026</time>
+        <p>This is my first post. I’m starting this site to keep notes on the things I build and learn, mostly about software, sometimes about coffee, and occasionally about the trail.</p>
+        <p>Expect short, practical posts: a bug that took too long to find, a database query that got ten times faster, a pour-over recipe worth repeating.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="links">
+        <li>GitHub: <a href="https://github.com/karmasherpadev">github.com/karmasherpadev</a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Karma Sherpa</div>
+</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
